@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Künstlerhaus - Florist &amp; Gift Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Künstlerhaus - florist &amp; gift boutique. Pilih buket siap pesan, gift bunga, atau rakit buket impianmu sendiri.">
+    <meta name="theme-color" content="#3d4a38">
+    <link rel="icon" type="image/png" href="image/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo" aria-label="Künstlerhaus"><span class="logo-mark">❀</span><span class="logo-text">Künstlerhaus<small>Florist &amp; Gift</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#catalog">Katalog</a></li>
+            <li><a href="#gift">Gift</a></li>
+            <li><a href="#builder">Rakit Sendiri</a></li>
+            <li><a href="#features">Keunggulan</a></li>
+            <li><a href="#location">📍 Lokasi</a></li>
+        </ul>
+        <button class="cart-btn" onclick="toggleCart()" aria-label="Buka keranjang">
+            🛒 <span class="cart-text">Keranjang</span> <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburgerBtn" onclick="toggleMobileMenu()" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero hero-k" id="home">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <span class="hero-eyebrow">Florist &amp; Gift Boutique</span>
+                <h1>Bunga yang <em>bercerita</em>, dirangkai dengan sepenuh hati.</h1>
+                <p>Künstlerhaus menghadirkan buket segar, gift bunga, dan rangkaian custom yang bisa kamu rakit sendiri, dari pilihan bunga, pita, sampai kertas pembungkusnya.</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn-primary">Lihat Koleksi</a>
+                    <a href="#builder" class="btn-outline">Rakit Sendiri</a>
+                </div>
+                <ul class="hero-points">
+                    <li><span>🌿</span> Bunga segar pilihan</li>
+                    <li><span>🎁</span> Gift siap kirim</li>
+                    <li><span>✂️</span> Rakit sesuka hati</li>
+                </ul>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-arch">
+                    <img src="image/kunstlerhaus-ilustrasi.png" alt="Ilustrasi florist Künstlerhaus memegang pot bunga" class="hero-illustration">
+                </div>
+
+                <div class="hero-seal" aria-hidden="true">
+                    <svg viewBox="0 0 120 120">
+                        <defs><path id="sealPath" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+                        <text class="seal-text"><textPath href="#sealPath" textLength="280" lengthAdjust="spacing">FRESH FLOWERS • GIFT • CUSTOM BOUQUET •</textPath></text>
+                        <text x="60" y="70" text-anchor="middle" class="seal-flower">❀</text>
+                    </svg>
+                </div>
+
+                <a href="#gift" class="hero-chip chip-gift">
+                    <span class="chip-icon">🎁</span>
+                    <span><strong>Gift Buket</strong><small>Hadiah manis untuk orang tersayang</small></span>
+                </a>
+                <a href="#builder" class="hero-chip chip-build">
+                    <span class="chip-icon">🌷</span>
+                    <span><strong>Rakit Sendiri</strong><small>Bunga, pita &amp; kertas pilihanmu</small></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>Buket Segar</span><i>✿</i><span>Gift Bunga</span><i>✿</i><span>Rakit Sendiri</span><i>✿</i><span>Pita &amp; Kertas Pilihan</span><i>✿</i><span>Kartu Ucapan</span><i>✿</i>
+            <span>Buket Segar</span><i>✿</i><span>Gift Bunga</span><i>✿</i><span>Rakit Sendiri</span><i>✿</i><span>Pita &amp; Kertas Pilihan</span><i>✿</i><span>Kartu Ucapan</span><i>✿</i>
+        </div>
+    </div>
+
+    <!-- FEATURES -->
+    <div class="features-section" id="features">
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🌹</div>
+                <h4>Bunga Segar</h4>
+                <p>Dipetik langsung dari kebun setiap pagi untuk kesegaran maksimal</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎨</div>
+                <h4>Rakit Sendiri</h4>
+                <p>Pilih bunga pertangkai sesuai selera dan budget kamu</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🚚</div>
+                <h4>Delivery Cepat</h4>
+                <p>Pengiriman same-day untuk area kota dengan packaging aman</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💝</div>
+                <h4>Custom Design</h4>
+                <p>Request desain khusus untuk wedding, anniversary & event</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CATALOG -->
+    <section class="section" id="catalog">
+        <div class="section-header fade-in">
+            <h2>🌺 Katalog Buket</h2>
+            <div class="section-divider"></div>
+            <p>Pilihan buket terbaik untuk setiap kesempatan spesialmu</p>
+        </div>
+
+        <div class="catalog-search fade-in">
+            <label for="productSearch" class="sr-only">Cari produk</label>
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="productSearch" placeholder="Cari buket berdasarkan nama..." autocomplete="off" oninput="onSearchInput(this.value)">
+            <button type="button" id="searchClear" class="search-clear" aria-label="Hapus pencarian" onclick="clearSearch()" hidden>✕</button>
+        </div>
+
+        <div class="category-tabs fade-in">
+            <button class="tab-btn active" data-cat="all" onclick="filterCategory('all')">Semua</button>
+            <button class="tab-btn" data-cat="gift" onclick="filterCategory('gift')">🎁 Gift</button>
+            <button class="tab-btn" data-cat="segar" onclick="filterCategory('segar')">Bunga Segar</button>
+            <button class="tab-btn" data-cat="artifisial" onclick="filterCategory('artifisial')">Bunga Artifisial</button>
+            <button class="tab-btn" data-cat="mawar" onclick="filterCategory('mawar')">Mawar</button>
+            <button class="tab-btn" data-cat="mix" onclick="filterCategory('mix')">Mix Bouquet</button>
+        </div>
+
+        <div class="occasion-tabs" id="occasionTabs" hidden></div>
+        <p class="catalog-info" id="catalogInfo" aria-live="polite"></p>
+
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- GIFT -->
+    <section class="gift-section" id="gift">
+        <div class="section-header fade-in visible">
+            <h2>🎁 Gift &amp; Hadiah Bunga</h2>
+            <div class="section-divider"></div>
+            <p>Kejutan manis untuk setiap momen, dikemas cantik dan siap dikirim</p>
+        </div>
+
+        <div class="gift-grid">
+            <button type="button" class="gift-card" onclick="showGifts('ulang-tahun')"><span class="gift-emoji">🎂</span><h3>Ulang Tahun</h3><p>Buket ceria untuk hari spesial</p></button>
+            <button type="button" class="gift-card" onclick="showGifts('anniversary')"><span class="gift-emoji">💞</span><h3>Anniversary</h3><p>Rangkaian romantis penuh makna</p></button>
+            <button type="button" class="gift-card" onclick="showGifts('wisuda')"><span class="gift-emoji">🎓</span><h3>Wisuda</h3><p>Rayakan pencapaian terbaikmu</p></button>
+            <button type="button" class="gift-card" onclick="showGifts('hari-ibu')"><span class="gift-emoji">💐</span><h3>Hari Ibu</h3><p>Ungkapan terima kasih yang tulus</p></button>
+            <button type="button" class="gift-card" onclick="showGifts('get-well')"><span class="gift-emoji">🌼</span><h3>Get Well Soon</h3><p>Semangat dan doa lewat bunga</p></button>
+            <button type="button" class="gift-card" onclick="showGifts('congratulations')"><span class="gift-emoji">🥂</span><h3>Congratulations</h3><p>Untuk kabar bahagia dan kesuksesan</p></button>
+        </div>
+
+        <div class="gift-banner">
+            <div>
+                <h3>Kirim kejutan manis hari ini</h3>
+                <p>Pilih gift siap kirim, atau rakit sendiri lengkap dengan pita dan kertas pilihanmu.</p>
+            </div>
+            <div class="gift-banner-actions">
+                <button type="button" class="gift-btn-light" onclick="showGifts()">Lihat Semua Gift</button>
+                <a href="#builder" class="gift-btn-ghost">Rakit Sendiri</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUILD YOUR BOUQUET -->
+    <section class="builder-section" id="builder">
+        <div class="section-header fade-in">
+            <h2>✂️ Rakit Buket Impianmu</h2>
+            <div class="section-divider"></div>
+            <p>Pilih bunga pertangkai, tambah pita & kertas, dan lihat harga real-time!</p>
+        </div>
+
+        <div class="builder-container">
+            <div class="builder-left">
+                <div class="builder-step">
+                    <div class="step-header">
+                        <span class="step-number">1</span>
+                        <h3>🌸 Pilih Bunga</h3>
+                    </div>
+                    <div class="builder-flowers" id="builderFlowers"></div>
+                </div>
+
+                <div class="builder-step">
+                    <div class="step-header">
+                        <span class="step-number">2</span>
+                        <h3>🎗️ Pilih Pita <small>(opsional)</small></h3>
+                    </div>
+                    <div class="ribbon-grid" id="ribbonGrid"></div>
+                </div>
+
+                <div class="builder-step">
+                    <div class="step-header">
+                        <span class="step-number">3</span>
+                        <h3>📜 Pilih Kertas <small>(opsional)</small></h3>
+                    </div>
+                    <div class="paper-grid" id="paperGrid"></div>
+                    <div class="paper-colors" id="paperColors" style="display:none;"></div>
+                </div>
+            </div>
+
+            <div class="builder-summary">
+                <h3>🧾 Ringkasan Buket</h3>
+
+                <div class="bq-wrap">
+                    <div class="bq-stage" id="bqStage" role="img" aria-label="Pratinjau buket rakitanmu"></div>
+                    <div class="bq-meta">
+                        <span class="bq-caption" id="bqCaption" aria-live="polite">Belum ada bunga</span>
+                        <button type="button" class="bq-shuffle" onclick="shuffleBouquet()">🔀 Acak Susunan</button>
+                    </div>
+                </div>
+
+                <div class="summary-section">
+                    <h4>🌷 Bunga Dipilih</h4>
+                    <div class="summary-items" id="summaryItems">
+                        <p class="empty-state">Belum ada bunga dipilih</p>
+                    </div>
+                </div>
+
+                <div class="summary-section">
+                    <h4>🎗️ Pita</h4>
+                    <div class="summary-packaging" id="summaryRibbon">
+                        <p class="empty-state">Belum ada pita dipilih</p>
+                    </div>
+                </div>
+
+                <div class="summary-section">
+                    <h4>📜 Kertas</h4>
+                    <div class="summary-packaging" id="summaryPaper">
+                        <p class="empty-state">Belum ada kertas dipilih</p>
+                    </div>
+                </div>
+
+                <div class="summary-section">
+                    <h4>💌 Catatan / Ucapan</h4>
+                    <textarea id="builderNote" class="builder-note" rows="2" maxlength="200" placeholder="Contoh: Untuk Ibu, selamat ulang tahun! (opsional)"></textarea>
+                </div>
+
+                <div class="summary-breakdown" id="summaryBreakdown" style="display:none;">
+                    <div class="breakdown-row">
+                        <span>Subtotal Bunga:</span>
+                        <span id="subtotalFlowers">Rp 0</span>
+                    </div>
+                    <div class="breakdown-row">
+                        <span>Pita:</span>
+                        <span id="subtotalRibbon">Rp 0</span>
+                    </div>
+                    <div class="breakdown-row">
+                        <span>Kertas:</span>
+                        <span id="subtotalPaper">Rp 0</span>
+                    </div>
+                </div>
+
+                <div class="summary-total">
+                    <span class="total-label">Total:</span>
+                    <span class="total-price" id="totalPrice">Rp 0</span>
+                </div>
+
+                <button type="button" class="wa-order-btn" onclick="orderBuilderViaWhatsApp()">💬 Pesan via WhatsApp</button>
+                <button class="checkout-btn" onclick="addBuilderToCart()">🛒 Tambah ke Keranjang</button>
+                <div class="summary-actions">
+                    <button type="button" class="save-btn" onclick="saveCurrentDesign()">💾 Simpan</button>
+                    <button type="button" class="save-btn" onclick="downloadDesignImage()">🖼️ Unduh Gambar</button>
+                </div>
+                <button class="clear-btn" onclick="clearBuilder()">🗑️ Reset Pilihan</button>
+            </div>
+        </div>
+
+        <div class="saved-designs" id="savedDesignsWrap" style="display:none;">
+            <h3>📁 Rangkaian Tersimpan</h3>
+            <p class="saved-hint">Tersimpan di browser ini. Klik Muat untuk mengedit lagi, atau Pesan untuk langsung kirim ke WhatsApp.</p>
+            <div class="saved-list" id="savedDesigns"></div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section class="location-section" id="location">
+        <div class="section-header fade-in">
+            <h2>📍 Kunjungi Toko Kami</h2>
+            <div class="section-divider"></div>
+            <p>Mampir langsung ke toko kami atau hubungi untuk pengiriman</p>
+        </div>
+
+        <div class="location-container">
+            <div class="location-info fade-in">
+                <div class="info-card">
+                    <div class="info-icon">🏪</div>
+                    <div class="info-content">
+                        <h4>Alamat Toko</h4>
+                        <p>Jl. Bumi Manti II No.32, Kp. Baru, Kec. Kedaton, Kota Bandar Lampung, Lampung 35141, Indonesia</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-content">
+                        <h4>Jam Operasional</h4>
+                        <p>Senin - Sabtu: 08.00 - 20.00 WIB</p>
+                        <p>Minggu: 09.00 - 17.00 WIB</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <div class="info-content">
+                        <h4>Telepon / WhatsApp</h4>
+                        <p><a href="tel:+6282281943213" data-tel-link><span data-store-phone>0822-8194-3213</span></a></p>
+                        <p><a href="https://wa.me/6282281943213" target="_blank" rel="noopener" data-wa-link>Chat via WhatsApp →</a></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📧</div>
+                    <div class="info-content">
+                        <h4>Email</h4>
+                        <!-- PERLU DIKONFIRMASI: alamat email toko, nomor telepon/WhatsApp, dan jam operasional. -->
+                        <p><a href="mailto:hello@kunstlerhaus.id">hello@kunstlerhaus.id</a></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📸</div>
+                    <div class="info-content">
+                        <h4>Social Media</h4>
+                        <!-- PERLU DIKONFIRMASI: akun Instagram & TikTok. Setelah URL resmi ada, ubah jadi <a href="URL" target="_blank" rel="noopener">. -->
+                        <p>Instagram: @kunstlerhaus</p>
+                        <p>TikTok: @kunstlerhaus.id</p>
+                    </div>
+                </div>
+
+                <div class="directions-buttons">
+                    <a href="https://www.google.com/maps/search/?api=1&query=-5.3694261,105.2595763" 
+                       target="_blank" class="btn-directions">
+                        🧭 Buka di Google Maps
+                    </a>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=-5.3694261,105.2595763" 
+                       target="_blank" class="btn-nav">
+                        🚗 Navigasi Arah
+                    </a>
+                </div>
+            </div>
+
+            <div class="location-map fade-in">
+                <div class="map-overlay-badge">📍 Künstlerhaus - Kedaton</div>
+                <iframe
+                    src="https://maps.google.com/maps?q=Jl.%20Bumi%20Manti%20II%20No.32,%20Kp.%20Baru,%20Kec.%20Kedaton,%20Kota%20Bandar%20Lampung,%20Lampung%2035141,%20Indonesia&t=m&z=17&output=embed&iwloc=near"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Keranjang <span class="cart-header-count" id="cartHeaderCount"></span></h3>
+            <button class="cart-close" onclick="toggleCart()" aria-label="Tutup keranjang">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <div class="empty-icon">🌸</div>
+                <p>Keranjang masih kosong</p>
+                <p style="font-size: 0.95rem; margin-top: 8px;">Yuk pilih bunga favoritmu!</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" hidden>
+            <p class="cart-footer-hint">Pesanan dilanjutkan lewat WhatsApp</p>
+            <div class="cart-footer-row">
+                <label class="cart-select-all">
+                    <span class="cb-wrap">
+                        <input type="checkbox" id="cartSelectAll" aria-label="Pilih semua produk" onchange="toggleSelectAll(this.checked)">
+                        <span class="cb"></span>
+                    </span>
+                    Semua
+                </label>
+                <div class="cart-total-wrap">
+                    <span class="cart-total-label">Total</span>
+                    <span class="total-amount" id="cartTotal">Rp 0</span>
+                </div>
+                <button type="button" class="cart-checkout-btn" id="cartCheckoutBtn" onclick="openCheckout()" disabled>Checkout (<span id="cartItemCount">0</span>)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✅</span>
+        <span id="toastMsg">Berhasil ditambahkan!</span>
+    </div>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-labelledby="detailName" onclick="if (event.target === this) closeProductDetail()">
+        <div class="modal modal-detail">
+            <button type="button" class="modal-x" onclick="closeProductDetail()" aria-label="Tutup detail produk">✕</button>
+            <div class="detail-grid">
+                <div class="detail-img-wrap"><img id="detailImg" src="" alt=""></div>
+                <div class="detail-info">
+                    <p class="detail-category" id="detailCategory"></p>
+                    <h3 id="detailName"></h3>
+                    <div class="detail-price" id="detailPrice"></div>
+                    <p class="detail-avail ok" id="detailAvail"></p>
+                    <p class="detail-desc" id="detailDesc"></p>
+                    <div class="detail-qty-row">
+                        <span>Jumlah</span>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn" id="detailQtyMinus" aria-label="Kurangi jumlah" onclick="changeDetailQty(-1)">−</button>
+                            <span class="qty-value" id="detailQty">1</span>
+                            <button type="button" class="qty-btn" id="detailQtyPlus" aria-label="Tambah jumlah" onclick="changeDetailQty(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="detail-subtotal"><span>Subtotal</span><strong id="detailSubtotal">Rp 0</strong></div>
+                    <button type="button" class="btn-primary detail-add" id="detailAddBtn" onclick="addDetailToCart()">🛒 Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" onclick="if (event.target === this) closeCheckout()">
+        <div class="modal modal-wide">
+            <button type="button" class="modal-x" onclick="closeCheckout()" aria-label="Tutup checkout">✕</button>
+
+            <!-- Langkah 1: formulir -->
+            <div id="checkoutStepForm">
+                <h3 id="checkoutTitle">Data Pemesanan</h3>
+                <p class="modal-sub">Isi data di bawah, lalu cek ringkasan pesanan sebelum lanjut ke WhatsApp.</p>
+                <form id="checkoutForm" novalidate onsubmit="return submitCheckoutForm(event)">
+                    <div class="form-field">
+                        <label for="coName">Nama pelanggan <span class="req">*</span></label>
+                        <input type="text" id="coName" autocomplete="name" maxlength="60" placeholder="Nama lengkap">
+                        <span class="field-error" id="coNameError"></span>
+                    </div>
+                    <div class="form-field">
+                        <label for="coPhone">Nomor WhatsApp <span class="req">*</span></label>
+                        <input type="tel" id="coPhone" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Contoh: 081234567890">
+                        <span class="field-error" id="coPhoneError"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="coMethod">Metode pengiriman</label>
+                            <select id="coMethod" onchange="updateAddressRequirement()">
+                                <option value="delivery">Diantar ke alamat</option>
+                                <option value="pickup">Ambil di toko</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="coDate">Tanggal pengiriman <span class="req">*</span></label>
+                            <input type="date" id="coDate">
+                            <span class="field-error" id="coDateError"></span>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="coAddress" id="coAddressLabel">Alamat pengiriman <span class="req">*</span></label>
+                        <textarea id="coAddress" rows="3" maxlength="300" autocomplete="street-address" placeholder="Nama jalan, nomor, kelurahan, kecamatan, kota"></textarea>
+                        <span class="field-error" id="coAddressError"></span>
+                    </div>
+                    <div class="form-field">
+                        <label for="coNote">Catatan tambahan <small>(opsional)</small></label>
+                        <textarea id="coNote" rows="2" maxlength="200" placeholder="Contoh: kirim sebelum jam 10 pagi"></textarea>
+                    </div>
+                    <div class="modal-actions">
+                        <button type="button" class="btn-outline" onclick="backToCartFromCheckout()">Kembali ke Keranjang</button>
+                        <button type="submit" class="btn-primary">Lihat Ringkasan</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Langkah 2: ringkasan -->
+            <div id="checkoutStepSummary" hidden>
+                <h3>Ringkasan Pesanan</h3>
+                <p class="modal-sub">Pastikan semua sudah benar. Pesan akan disiapkan di WhatsApp toko.</p>
+                <div id="checkoutSummaryBody"></div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-outline" onclick="backToCheckoutForm()">Ubah Data</button>
+                    <button type="button" class="btn-primary" onclick="continueToWhatsApp()">💬 Lanjutkan ke WhatsApp</button>
+                </div>
+            </div>
+
+            <!-- Langkah 3: setelah WhatsApp dibuka -->
+            <div id="checkoutStepDone" hidden>
+                <div class="success-icon">💬</div>
+                <h3>Satu langkah lagi</h3>
+                <p>WhatsApp sudah dibuka dengan pesan pesananmu. <strong>Pesanan belum terkirim</strong> sampai kamu menekan tombol kirim di WhatsApp secara manual.</p>
+                <p class="modal-sub">Produk belum dihapus dari keranjang. Setelah pesan terkirim, tekan "Sudah Saya Kirim".</p>
+                <div class="modal-actions stacked">
+                    <a class="btn-outline" id="reopenWaLink" href="#" target="_blank" rel="noopener">Buka WhatsApp Lagi</a>
+                    <button type="button" class="btn-primary" onclick="confirmOrderSent()">✅ Sudah Saya Kirim</button>
+                    <button type="button" class="link-btn" onclick="backToCartFromCheckout()">Kembali ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BUILDER MOBILE BAR -->
+    <div class="builder-bar" id="builderBar">
+        <div><small>Total buket</small><strong id="builderBarTotal">Rp 0</strong></div>
+        <button type="button" onclick="document.querySelector('.builder-summary').scrollIntoView({behavior:'smooth', block:'start'})">Lihat Ringkasan</button>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+    <!-- WA FLOAT -->
+    <a href="https://wa.me/6282281943213" class="wa-float" target="_blank" rel="noopener" aria-label="Chat via WhatsApp" data-wa-link>💬</a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Künstlerhaus</h3>
+                <p>Toko bunga online terpercaya dengan koleksi bunga segar dan artifisial berkualitas. Melayani pengiriman untuk segala acara spesialmu.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#catalog">Katalog</a></li>
+                    <li><a href="#builder">Rakit Sendiri</a></li>
+                    <li><a href="#location">Lokasi Toko</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kategori</h4>
+                <ul>
+                    <li><a href="#catalog" onclick="showCategory('segar'); return false;">Bunga Segar</a></li>
+                    <li><a href="#catalog" onclick="showCategory('artifisial'); return false;">Bunga Artifisial</a></li>
+                    <li><a href="#catalog" onclick="showCategory('mawar'); return false;">Buket Mawar</a></li>
+                    <li><a href="#catalog" onclick="showCategory('mix'); return false;">Mix Bouquet</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <ul>
+                    <li><a href="#location">📍 Jl. Bumi Manti II No.32, Bandar Lampung</a></li>
+                    <li><a href="tel:+6282281943213" data-tel-link>📞 <span data-store-phone>0822-8194-3213</span></a></li>
+                    <li><a href="mailto:hello@kunstlerhaus.id">📧 hello@kunstlerhaus.id</a></li>
+                    <li><span class="footer-text">📸 @kunstlerhaus</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Künstlerhaus. All rights reserved. Made with 🌸</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
